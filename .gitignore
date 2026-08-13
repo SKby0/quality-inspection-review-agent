@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Secrets / environment
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 审核过程中产生的中间/生成文件（原始材料与 HTML 报告保留在审核文件夹，不属于 skill 本体）
+*.html
+review_manifest.json
+*_fields.json
+*_extracted.json
+*_umi_ocr.json
+qr_result.json
+*_qr.json
+links.json
+online-report.json
+*_online.json
+tmp_*/
+online_verify/
+evidence/

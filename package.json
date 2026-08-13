@@ -1,0 +1,10 @@
+﻿{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "verify-online-report": "node scripts/verify_online_report.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.55.0"
+  }
+}
